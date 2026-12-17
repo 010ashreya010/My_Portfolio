@@ -84,9 +84,9 @@
 
         <div class="about-grid">
           <div class="about-text">
-            <p>I am a final-year Computer Science Engineering student at <strong>Birla Institute of Technology, Mesra</strong>, currently working full-time as a <strong>Software Development Engineer Trainee</strong> at <a href="https://sigmoid.com" target="_blank" rel="noopener" class="inline-link">Sigmoid Analytics</a> in Bangalore.</p>
-            <p>I am a tech generalist enthusiast with hands-on experience in <strong>Data Engineering</strong>, <strong>Web Development</strong>, and <strong>Data Analysis</strong>. I've built production-grade ETL pipelines with AWS, Databricks, PySpark, Snowflake, and Apache Airflow, and full-stack web applications on the MERN/PERN stack.</p>
-            <p>I thrive in dynamic environments where I can leverage my diverse skill set to create impactful solutions. Whether it's building efficient data pipelines, developing data-driven insights, or crafting clean web applications, I am always eager to take on new challenges and deliver high-quality results.</p>
+            <p>I'm Ashreya Verma, a <strong>Software Development Engineer Trainee</strong> at <a href="https://sigmoid.com" target="_blank" rel="noopener" class="inline-link">Sigmoid</a> in Bengaluru, working across <strong>backend engineering</strong> and <strong>data engineering</strong>. I build microservices in Java 17 and Spring Boot, and I build cloud data pipelines on AWS, Databricks, and Snowflake.</p>
+            <p>Recently I designed an <strong>11-service e-commerce platform</strong> with Saga-based order workflows. Before that, I migrated a <strong>25 GB MySQL database to Amazon RDS PostgreSQL</strong> using AWS DMS with continuous CDC.</p>
+            <p>I hold a B.Tech in Computer Science from <strong>Birla Institute of Technology, Mesra</strong> (CGPA 8.62/10).</p>
           </div>
 
           <div class="stats-grid">
@@ -95,8 +95,8 @@
               <span class="stat-label">CGPA / 10</span>
             </div>
             <div class="stat-card">
-              <span class="stat-number">7.9M+</span>
-              <span class="stat-label">Records Processed</span>
+              <span class="stat-number">25 GB</span>
+              <span class="stat-label">Data Migrated</span>
             </div>
             <div class="stat-card">
               <span class="stat-number">0</span>
@@ -157,15 +157,17 @@
                     Sigmoid Analytics &middot; On-site, Bangalore
                   </p>
                 </div>
-                <span class="timeline-period">Jul 2026 &ndash; Present</span>
+                <span class="timeline-period">Aug 2026 &ndash; Present</span>
               </div>
               <ul class="timeline-bullets">
-                <li>Implemented an end-to-end <strong>MySQL 8.0 &rarr; Amazon RDS PostgreSQL</strong> migration using <strong>AWS DMS</strong>, running an initial Full Load followed by continuous Change Data Capture (CDC).</li>
-                <li>Configured MySQL binary logging, an EC2 relay with SSH reverse tunnel, and AWS DMS endpoints and replication tasks to replicate ongoing changes from a locally hosted MySQL database to PostgreSQL.</li>
-                <li>Validated migration accuracy across <strong>15 tables</strong> using source-target row-count reconciliation, MD5/hash-based data validation, and CDC testing, achieving <strong>0 migration errors</strong>.</li>
+                <li>Designed an <strong>11-service e-commerce microservices platform</strong>, covering authentication, users, catalogue, inventory, cart, orders, payments, shipping, and notifications.</li>
+                <li>Built REST APIs in <strong>Java 17 and Spring Boot</strong> with JWT auth, refresh tokens, RBAC, and API Gateway features (routing, rate limiting, CORS, correlation IDs).</li>
+                <li>Integrated <strong>PostgreSQL, MongoDB, Redis, and AWS S3</strong> for persistence, caching, and image storage.</li>
+                <li>Implemented <strong>Saga orchestration</strong>, idempotency, and transactional workflows for consistency across services.</li>
+                <li>Built inventory management with pessimistic locking, optimistic concurrency control, stock reservation and release, auditing, and logical deletion.</li>
               </ul>
               <div class="tag-list">
-                <span class="tag">AWS DMS</span><span class="tag">MySQL</span><span class="tag">PostgreSQL</span><span class="tag">CDC</span><span class="tag">EC2</span><span class="tag">RDS</span>
+                <span class="tag">Java 17</span><span class="tag">Spring Boot</span><span class="tag">Microservices</span><span class="tag">PostgreSQL</span><span class="tag">MongoDB</span><span class="tag">Redis</span><span class="tag">AWS S3</span>
               </div>
             </div>
           </div>
@@ -185,12 +187,14 @@
                 <span class="timeline-period">Jan 2026 &ndash; Jul 2026</span>
               </div>
               <ul class="timeline-bullets">
-                <li>Engineered an end-to-end <strong>ETL pipeline</strong> using Python, PySpark, AWS S3, Databricks, Apache Airflow, Delta Lake, and Snowflake to process <strong>7.9M+ records spanning 23 years</strong> of large-scale data.</li>
-                <li>Designed automated <strong>Bronze, Silver, and Gold</strong> data workflows using Apache Airflow and Databricks, orchestrating <strong>6+ data processing and validation workflows</strong> for reliable and scalable data transformation.</li>
-                <li>Implemented <strong>SCD Type 1/2</strong>, Delta Lake optimization, and automated data quality testing across the pipeline, improving data consistency and enabling efficient processing for downstream analytics.</li>
+                <li>Migrated a <strong>25 GB MySQL 8.0 database</strong> (~1.2M rows, 15 tables) to <strong>Amazon RDS PostgreSQL</strong> with <strong>AWS DMS</strong>: full load followed by continuous CDC.</li>
+                <li>Configured MySQL binlog and DMS endpoints and tasks, with a target <strong>CDC lag under 10 seconds</strong> in test conditions.</li>
+                <li>Connected DMS to a local Dockerized MySQL source through an EC2 relay and SSH reverse tunnel.</li>
+                <li>Resolved schema and data-type mismatches with manual DDL and type mappings.</li>
+                <li>Validated all <strong>15 tables</strong> with row counts, hash checks, and CDC tests, with <strong>zero mismatches</strong>.</li>
               </ul>
               <div class="tag-list">
-                <span class="tag">PySpark</span><span class="tag">AWS S3</span><span class="tag">Databricks</span><span class="tag">Airflow</span><span class="tag">Delta Lake</span><span class="tag">Snowflake</span><span class="tag">Python</span>
+                <span class="tag">AWS DMS</span><span class="tag">MySQL</span><span class="tag">PostgreSQL</span><span class="tag">CDC</span><span class="tag">EC2</span><span class="tag">RDS</span><span class="tag">Docker</span>
               </div>
             </div>
           </div>
@@ -371,31 +375,31 @@
           <div class="skill-group">
             <h3 class="skill-group-title"><ion-icon name="code-slash-outline"></ion-icon> Languages</h3>
             <div class="skill-pills">
-              <span class="pill">Python</span><span class="pill">Java</span><span class="pill">C</span><span class="pill">JavaScript</span><span class="pill">HTML5</span><span class="pill">CSS3</span><span class="pill">SQL</span><span class="pill">R</span>
+              <span class="pill">Java</span><span class="pill">Python</span><span class="pill">SQL</span><span class="pill">PySpark</span>
             </div>
           </div>
           <div class="skill-group">
-            <h3 class="skill-group-title"><ion-icon name="cloud-outline"></ion-icon> Cloud &amp; Data Engineering</h3>
+            <h3 class="skill-group-title"><ion-icon name="git-network-outline"></ion-icon> Backend</h3>
             <div class="skill-pills">
-              <span class="pill highlight">AWS S3</span><span class="pill highlight">AWS Glue</span><span class="pill highlight">Athena</span><span class="pill highlight">Redshift</span><span class="pill highlight">Lambda</span><span class="pill highlight">Kinesis</span><span class="pill highlight">Firehose</span><span class="pill highlight">DynamoDB</span><span class="pill highlight">IAM</span><span class="pill highlight">CloudWatch</span><span class="pill highlight">Databricks</span><span class="pill highlight">Snowflake</span><span class="pill highlight">Apache Airflow</span>
+              <span class="pill">Java 17</span><span class="pill">Spring Boot</span><span class="pill">Microservices</span><span class="pill">REST APIs</span><span class="pill">JWT Auth</span><span class="pill">API Gateway</span><span class="pill">Apache Kafka</span><span class="pill">Redis</span>
             </div>
           </div>
           <div class="skill-group">
-            <h3 class="skill-group-title"><ion-icon name="git-network-outline"></ion-icon> Frameworks &amp; Libraries</h3>
+            <h3 class="skill-group-title"><ion-icon name="server-outline"></ion-icon> Data Engineering</h3>
             <div class="skill-pills">
-              <span class="pill">PySpark</span><span class="pill">Delta Lake</span><span class="pill">Spring Boot</span><span class="pill">Node.js</span><span class="pill">Express.js</span><span class="pill">React</span>
+              <span class="pill">Databricks</span><span class="pill">Delta Lake</span><span class="pill">Apache Airflow</span><span class="pill">Snowflake</span><span class="pill">ETL/ELT</span><span class="pill">Medallion Architecture</span><span class="pill">SCD Type 1/2</span><span class="pill">CDC</span><span class="pill">Data Quality</span><span class="pill">Incremental Processing</span>
             </div>
           </div>
           <div class="skill-group">
-            <h3 class="skill-group-title"><ion-icon name="server-outline"></ion-icon> Databases &amp; Warehousing</h3>
+            <h3 class="skill-group-title"><ion-icon name="cloud-outline"></ion-icon> AWS</h3>
             <div class="skill-pills">
-              <span class="pill">MySQL</span><span class="pill">PostgreSQL</span><span class="pill">Data Warehousing</span><span class="pill">AWS RDS</span><span class="pill">AWS DMS</span>
+              <span class="pill highlight">S3</span><span class="pill highlight">DMS</span><span class="pill highlight">RDS</span><span class="pill highlight">EC2</span><span class="pill highlight">Lambda</span><span class="pill highlight">Glue</span><span class="pill highlight">Athena</span><span class="pill highlight">Redshift Serverless</span><span class="pill highlight">Kinesis</span><span class="pill highlight">Firehose</span><span class="pill highlight">IAM</span><span class="pill highlight">CloudWatch</span>
             </div>
           </div>
           <div class="skill-group">
-            <h3 class="skill-group-title"><ion-icon name="construct-outline"></ion-icon> Tools &amp; Platforms</h3>
+            <h3 class="skill-group-title"><ion-icon name="construct-outline"></ion-icon> Databases &amp; Tools</h3>
             <div class="skill-pills">
-              <span class="pill">Git</span><span class="pill">GitHub</span><span class="pill">VS Code</span><span class="pill">Jupyter</span><span class="pill">Google Colab</span><span class="pill">GenAI</span>
+              <span class="pill">PostgreSQL</span><span class="pill">MySQL</span><span class="pill">MongoDB</span><span class="pill">DynamoDB</span><span class="pill">Git</span><span class="pill">GitHub</span><span class="pill">VS Code</span><span class="pill">Jupyter</span>
             </div>
           </div>
         </div>
